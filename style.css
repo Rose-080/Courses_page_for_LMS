@@ -1,0 +1,77 @@
+/* Tailwind already loaded; custom rules here for animations & look */
+:root{
+  --red: #FC1234;
+  --bg: #040406;
+  --card: #0d0d0f;
+}
+
+/* hero big text style */
+.hero-big {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  -webkit-text-stroke: 0px;
+}
+
+/* floating blobs */
+@keyframes blob1 {
+  0%{ transform: translateY(0) translateX(0) scale(1); }
+  50%{ transform: translateY(-18px) translateX(10px) scale(1.05); }
+  100%{ transform: translateY(0) translateX(0) scale(1); }
+}
+@keyframes blob2 {
+  0%{ transform: translateY(0) translateX(0) scale(1); }
+  50%{ transform: translateY(10px) translateX(-8px) scale(1.02); }
+  100%{ transform: translateY(0); transform: translateX(0) scale(1); }
+}
+.animate-blob1 { animation: blob1 8s ease-in-out infinite; }
+.animate-blob2 { animation: blob2 10s ease-in-out infinite; }
+
+/* helper classes applied inline in HTML */
+.animate-blob1 { animation: blob1 9s ease-in-out infinite; }
+.animate-blob2 { animation: blob2 11s ease-in-out infinite; }
+
+/* pulse CTA */
+@keyframes pulseC {
+  0% { box-shadow: 0 0 0 0 rgba(252,18,52,0.16); transform: translateY(0); }
+  70% { box-shadow: 0 10px 30px -10px rgba(252,18,52,0.22); transform: translateY(-2px); }
+  100% { box-shadow: 0 0 0 0 rgba(252,18,52,0); transform: translateY(0); }
+}
+.pulse-cta { animation: pulseC 3.2s infinite; }
+
+/* accordion chevron rotate */
+.accordion-btn i { transition: transform .35s ease; }
+.accordion-btn[aria-expanded="true"] i { transform: rotate(180deg); }
+
+/* accordion panel open/close handled by max-height transition in JS */
+
+/* option menu */
+.option-menu { transition: opacity .2s ease, transform .18s ease; transform-origin: top right; z-index: 40; }
+.option-menu.show { display: block; opacity: 1; transform: translateY(0) scale(1); }
+.option-menu.hidden { display: none; opacity: 0; transform: translateY(-6px) scale(.98); }
+
+/* progress fill transition */
+.progress-fill { transition: width 900ms cubic-bezier(.2,.9,.3,1); }
+
+/* buttons */
+.btn-primary { background: linear-gradient(90deg,var(--red),#e33a3a); }
+.btn-ghost { background: transparent; border: 1px solid rgba(255,255,255,0.04); }
+
+/* rating bar */
+.rating-fill { transition: width 800ms cubic-bezier(.2,.9,.3,1); }
+
+/* option button hover */
+.option-btn:hover { transform: translateY(-2px); }
+
+/* modal visible */
+#courseModal.show { display: flex; }
+
+/* back-to-top show */
+#backTop.show { display: inline-flex; }
+
+/* small screens tweaks */
+@media (max-width: 1024px){
+  .hero-big { font-size: clamp(36px, 10vw, 64px); }
+}
+
+/* subtle shadows */
+.shadow-lg { box-shadow: 0 10px 30px rgba(0,0,0,0.65); }

@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Black Origin — My Courses</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased bg-[#040406] text-gray-200 font-[Montserrat]">
+
+  <!-- TOP INFO -->
+  <div class="bg-[#0b0b0c] border-b border-red-900 text-sm">
+    <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+      <div class="flex gap-6 text-gray-300">
+        <div class="flex items-center gap-2"><i class="bi bi-telephone-fill text-red-500"></i><a href="tel:01853453887" class="hover:text-white">01853453887</a></div>
+        <div class="flex items-center gap-2"><i class="bi bi-envelope-fill text-red-500"></i><a href="mailto:blackoriginofficial@gmail.com" class="hover:text-white">blackoriginofficial@gmail.com</a></div>
+      </div>
+      <div class="flex gap-3">
+        <a href="#" class="text-gray-400 hover:text-red-500"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-gray-400 hover:text-red-500"><i class="bi bi-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-transparent backdrop-blur-sm">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <a class="flex items-center gap-3" href="#">
+        <div class="w-11 h-11 rounded-md bg-gradient-to-br from-red-600 to-red-400 flex items-center justify-center shadow-sm">
+          <img src="logo-icon.png" alt="logo" class="w-9 h-9 rounded-sm object-cover">
+        </div>
+        <span class="text-white font-bold text-lg">Black Origin</span>
+      </a>
+
+     <nav class="hidden lg:flex items-center gap-8 text-gray-200 relative">
+  <div class="relative group">
+    <a href="#" class="hover:text-red-500 transition cursor-pointer">Home</a>
+  </div>
+
+  <div class="relative group">
+    <a class="hover:text-red-500 transition cursor-pointer">All Courses</a>
+    <ul class="absolute left-0 mt-2 w-48 bg-white text-gray-800 rounded-md shadow-lg opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300 z-50">
+      <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="courses.html">Courses</a></li>
+      <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="courses-details.html">Courses Details</a></li>
+    </ul>
+  </div>
+
+<div class="relative group">
+    <a class="hover:text-red-500 transition cursor-pointer">Blog</a>
+    <ul class="absolute left-0 mt-2 w-60 bg-white text-gray-800 rounded-md shadow-lg opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300 z-50">
+      <li>
+        <a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition cursor-pointer">Blog</a>
+        <ul class="pl-4 mt-1 opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300">
+          <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="blog-grid.html">Blog Grid</a></li>
+          <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="blog-left-sidebar.html">Left Sidebar</a></li>
+          <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="blog-right-sidebar.html">Right Sidebar</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition cursor-pointer">Blog Details</a>
+        <ul class="pl-4 mt-1 opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300">
+          <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="blog-details-left-sidebar.html">Left Sidebar</a></li>
+          <li><a class="block px-4 py-2 hover:bg-red-500 hover:text-white transition" href="blog-details-right-sidebar.html">Right Sidebar</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+
+
+
+  <div class="relative group">
+    <a href="contact.html" class="hover:text-red-500 transition cursor-pointer">Contact</a>
+  </div>
+</nav>
+
+
+      
+
+    
+      
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a class="px-4 py-1 text-sm border border-red-700 rounded-md hover:bg-red-700/10" href="#">Sign In</a>
+        <a class="px-4 py-1 text-sm bg-red-600 hover:bg-red-700 rounded-md" href="#">Sign Up</a>
+      </div>
+
+      <!-- mobile toggle -->
+      <button id="mobileToggle" class="lg:hidden text-2xl text-gray-200"><i class="bi bi-list"></i></button>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden bg-[#070707] border-t border-red-900">
+      <div class="px-4 py-4 flex flex-col gap-3">
+        <a href="#" class="py-2 text-gray-200">Home</a>
+        <a href="#" class="py-2 text-gray-200">All Courses</a>
+        <a href="#" class="py-2 text-gray-200">About</a>
+        <a href="#" class="py-2 text-gray-200">Contact</a>
+        <div class="pt-2 border-t border-red-900">
+          <a class="block py-2 text-center border border-red-700 rounded-md text-sm text-gray-200" href="#">Sign In</a>
+          <a class="block py-2 text-center bg-red-600 rounded-md mt-2 text-sm" href="#">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="relative overflow-hidden">
+    <!-- floating shapes -->
+    <div class="absolute -left-24 -top-24 w-96 h-96 rounded-full bg-gradient-to-br from-red-700/30 to-transparent blur-3xl animate-blob1 pointer-events-none"></div>
+    <div class="absolute -right-20 top-40 w-72 h-72 rounded-full bg-gradient-to-br from-red-600/20 to-transparent blur-2xl animate-blob2 pointer-events-none"></div>
+
+    <div class="container mx-auto px-4 py-28 text-center">
+      <h1 class="text-[44px] md:text-[86px] leading-tight font-extrabold text-white drop-shadow-lg tracking-tight hero-big">
+        Black Origin
+      </h1>
+
+      <div class="mt-4 flex justify-center items-center gap-4">
+        <div class="text-xl md:text-2xl text-gray-300">Learn with us :</div>
+        <div class="text-2xl md:text-3xl font-bold text-red-500 rotating-words" aria-live="polite"></div>
+      </div>
+
+      <p class="max-w-2xl mx-auto mt-6 text-gray-400 text-lg">All courses have amazing offers for all club partners.</p>
+
+      <div class="mt-8 flex justify-center gap-4">
+        <a href="#courses" class="px-6 py-3 bg-red-600 rounded-lg text-white font-semibold hover:scale-[1.02] transition-shadow shadow-lg pulse-cta">Browse Courses</a>
+        <a href="#services" class="px-6 py-3 border border-red-600 text-red-500 rounded-lg hover:bg-red-600/10 transition">What we offer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE OFFER (Accordion toggles) -->
+  <section id="services" class="py-12">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-semibold text-white">What we offer</h2>
+        <p class="text-gray-400 mt-2">Practical courses & mentorship designed for jobs and projects.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- left: accordion -->
+        <div class="space-y-4">
+          <div class="accordion-card bg-[#0d0d0f] rounded-xl p-4 shadow-md">
+            <button class="accordion-btn w-full text-left flex items-center justify-between" data-target="acc1">
+              <div>
+                <div class="text-white font-semibold">Full Stack Development</div>
+                <div class="text-gray-400 text-sm">React, PHP, LARAVEL, REST APIs, Deployment</div>
+              </div>
+              <i class="bi bi-chevron-down text-gray-400"></i>
+            </button>
+            <div id="acc1" class="accordion-panel mt-3 text-gray-300 text-sm max-h-0 overflow-hidden transition-all duration-500">
+              Build production-ready web apps, CRUD systems, authentication, and deploy to cloud providers.
+            </div>
+          </div>
+
+          <div class="accordion-card bg-[#0d0d0f] rounded-xl p-4 shadow-md">
+            <button class="accordion-btn w-full text-left flex items-center justify-between" data-target="acc2">
+              <div>
+                <div class="text-white font-semibold">CCNA</div>
+                <div class="text-gray-400 text-sm">TCP/IP, Routing, Switching, Practical Labs</div>
+              </div>
+              <i class="bi bi-chevron-down text-gray-400"></i>
+            </button>
+            <div id="acc2" class="accordion-panel mt-3 text-gray-300 text-sm max-h-0 overflow-hidden transition-all duration-500">
+              Hands-on network labs, configuration, troubleshooting and certification prep.
+            </div>
+          </div>
+
+          <div class="accordion-card bg-[#0d0d0f] rounded-xl p-4 shadow-md">
+            <button class="accordion-btn w-full text-left flex items-center justify-between" data-target="acc3">
+              <div>
+                <div class="text-white font-semibold">Python</div>
+                <div class="text-gray-400 text-sm">Scripting, Pandas, ML basics, Data pipelines</div>
+              </div>
+              <i class="bi bi-chevron-down text-gray-400"></i>
+            </button>
+            <div id="acc3" class="accordion-panel mt-3 text-gray-300 text-sm max-h-0 overflow-hidden transition-all duration-500">
+              Practical Python, data processing and visualization.
+            </div>
+          </div>
+        </div>
+
+        <!-- center: big show text + demo -->
+        <div class="flex flex-col items-center justify-center gap-4 p-6">
+          <div class="bg-gradient-to-r from-[#0b0b0b] to-[#120000] p-8 rounded-2xl shadow-xl w-full text-center">
+            <h3 class="text-3xl md:text-4xl font-extrabold text-white leading-tight">Track. Learn. Build.</h3>
+            <p class="text-gray-400 mt-3">Progress-tracking, collections, ratings, downloadable resources — made for learners.</p>
+            <div class="mt-6 flex gap-3 justify-center">
+              <button class="px-5 py-2 bg-red-600 rounded-md hover:scale-[1.03] transition">Start Learning</button>
+              <button class="px-5 py-2 border border-red-700 text-red-500 rounded-md hover:bg-red-700/10">Instructor? Teach</button>
+            </div>
+          </div>
+
+          <!-- small features -->
+          <div class="grid grid-cols-2 gap-4 w-full">
+            <div class="feature-card bg-[#0d0d0f] p-4 rounded-lg text-center">
+              <div class="text-red-500 text-xl mb-2"><i class="bi bi-speedometer2"></i></div>
+              <div class="font-semibold">Live Projects</div>
+            </div>
+            <div class="feature-card bg-[#0d0d0f] p-4 rounded-lg text-center">
+              <div class="text-red-500 text-xl mb-2"><i class="bi bi-people"></i></div>
+              <div class="font-semibold">Mentorship</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- right: more accordion -->
+        <div class="space-y-4">
+          <div class="accordion-card bg-[#0d0d0f] rounded-xl p-4 shadow-md">
+            <button class="accordion-btn w-full text-left flex items-center justify-between" data-target="acc4">
+              <div>
+                <div class="text-white font-semibold">UI/UX & Design</div>
+                <div class="text-gray-400 text-sm">Figma, Prototyping, Design systems</div>
+              </div>
+              <i class="bi bi-chevron-down text-gray-400"></i>
+            </button>
+            <div id="acc4" class="accordion-panel mt-3 text-gray-300 text-sm max-h-0 overflow-hidden transition-all duration-500">
+              Learn user research, wireframing and build beautiful interfaces with Figma & real case studies.
+            </div>
+          </div>
+
+          <div class="accordion-card bg-[#0d0d0f] rounded-xl p-4 shadow-md">
+            <button class="accordion-btn w-full text-left flex items-center justify-between" data-target="acc5">
+              <div>
+                <div class="text-white font-semibold">MS Office</div>
+                <div class="text-gray-400 text-sm">Excel, PowerPoint, Word</div>
+              </div>
+              <i class="bi bi-chevron-down text-gray-400"></i>
+            </button>
+            <div id="acc5" class="accordion-panel mt-3 text-gray-300 text-sm max-h-0 overflow-hidden transition-all duration-500">
+              Practical spreadsheets, reports, automation and professional presentations.
+            </div>
+          </div>
+
+          <div class="accordion-card bg-[#0d0d0f] rounded-xl p-4 shadow-md">
+            <button class="accordion-btn w-full text-left flex items-center justify-between" data-target="acc6">
+              <div>
+                <div class="text-white font-semibold">MERT Stack</div>
+                <div class="text-gray-400 text-sm">JavaScript-based technology stack for building modern, full-stack web applications.</div>
+              </div>
+              <i class="bi bi-chevron-down text-gray-400"></i>
+            </button>
+            <div id="acc6" class="accordion-panel mt-3 text-gray-300 text-sm max-h-0 overflow-hidden transition-all duration-500">
+              consists of four components: MongoDB (database), Express.js (server-side framework), React (front-end library), and Node.js (server-side runtime environment).
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES (Search + Category nav + Cards) -->
+  <section id="courses" class="py-12">
+    <div class="container mx-auto px-4">
+      <!-- search & category -->
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+        <div class="flex gap-3 items-center">
+          <div class="relative">
+            <input id="searchInput" type="text" placeholder="Search courses" class="bg-[#0b0b0b] rounded-lg px-4 py-2 w-80 focus:outline-none" />
+            <button id="searchBtn" class="absolute right-1 top-1/2 -translate-y-1/2 bg-red-600 px-3 py-1 rounded-md text-white"><i class="bi bi-search"></i></button>
+          </div>
+          <div class="hidden md:flex gap-2">
+            <button class="tab-btn px-4 py-2 rounded-md bg-[#0d0d0f] text-gray-300" data-filter="all">All Courses</button>
+            <button class="tab-btn px-4 py-2 rounded-md text-gray-300" data-filter="collections">Collections</button>
+            <button class=" tab-btn px-4 py-2 rounded-md text-gray-300" data-filter="wishlist">Wishlist</button>
+            <button class="tab-btn px-4 py-2 rounded-md text-gray-300" data-filter="archived">Archived</button>
+          </div>
+        </div>
+
+        
+      </div>
+
+      <!-- cards grid -->
+      <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- card (replicate 6 cards) -->
+        <!-- Card 1 -->
+        <article class="course-card bg-[#0d0d0f] rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2" data-category="all enrolled">
+          <div class="relative h-44">
+            <img data-src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?q=80&w=1200&auto=format&fit=crop" alt="course image" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3">
+              <button class="option-btn bg-[#0b0b0b]/70 p-2 rounded-md text-gray-200"><i class="bi bi-three-dots-vertical"></i></button>
+              <div class="option-menu hidden mt-2 bg-[#0a0a0a] border border-red-900 rounded-md p-2 text-sm w-52 shadow-xl">
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-share me-2"></i>Share</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-folder-plus me-2"></i>Create Collection</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded favorite"> <i class="bi bi-star me-2"></i>Favorite</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded archive"> <i class="bi bi-archive me-2"></i>Archive</a>
+                <div class="border-t border-red-900 my-2"></div>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded view-detail" data-title="Data Science & ML with Python">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <img src="https://aem.dropbox.com/cms/content/dam/dropbox/blog/files/2019/11/guido_social-landscape.jpg/_jcr_content/renditions/guido_social-landscape.og.jpg" class="w-11 h-11 rounded-full object-cover" alt="author">
+              <div>
+                <div class="text-white font-semibold">Guido van Rossum</div>
+                <div class="text-sm text-gray-400">Inventor of Python</div>
+              </div>
+            </div>
+
+            <h3 class="text-lg font-semibold text-white mb-2">Data Science and Machine Learning with Python. Hands On!</h3>
+
+             <div class="courses-rating">
+                                        <p>45% Complete</p>
+
+                                        <div class="rating-progress-bar">
+                                            <div class="rating-line" style="width: 45%;"></div>
+                                        </div>
+
+                                        <div class="rating-meta">
+                                            <span class="rating-star">
+													<span class="rating-bar" style="width: 80%;"></span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+            <div class="progress h-2 bg-[#111] rounded-full overflow-hidden mb-3">
+              <div class="progress-fill bg-red-600 h-full" data-progress="38" style="width:0%"></div>
+            </div>
+
+            <div class="flex gap-2">
+              <button class="btn-ghost w-full py-2 rounded-md border border-red-900 text-sm text-gray-200 view-detail" data-title="Data Science and Machine Learning with Python">Explore</button>
+              <button class="btn-primary w-28 py-2 rounded-md text-white text-sm">Enroll</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="course-card bg-[#0d0d0f] rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2" data-category="all collections">
+          <div class="relative h-44">
+            <img data-src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop" alt="course image" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3">
+              <button class="option-btn bg-[#0b0b0b]/70 p-2 rounded-md text-gray-200"><i class="bi bi-three-dots-vertical"></i></button>
+              <div class="option-menu hidden mt-2 bg-[#0a0a0a] border border-red-900 rounded-md p-2 text-sm w-52 shadow-xl">
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-share me-2"></i>Share</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-folder-plus me-2"></i>Create Collection</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded favorite"> <i class="bi bi-star me-2"></i>Favorite</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded archive"> <i class="bi bi-archive me-2"></i>Archive</a>
+                <div class="border-t border-red-900 my-2"></div>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded view-detail" data-title="Create Amazing Color Schemes for Your UX">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBAifkrjO_w1dR6zGe3wFDYJd3jqoJFmRNt61fy7ghJV1eTrxkAFaLw-BJFctKzAO_ifqm2RlfIEyXj6BKbSzJV6FponjGWjeXxZqq89F33w" class="w-11 h-11 rounded-full object-cover" alt="author">
+              <div>
+                <div class="text-white font-semibold">Don Norman</div>
+                <div class="text-sm text-gray-400">Father of UX design</div>
+              </div>
+            </div>
+
+            <h3 class="text-lg font-semibold text-white mb-2">Create Amazing Color Schemes for Your UX Design Projects</h3>
+
+         <div class="courses-rating">
+                                        <p>80% Complete</p>
+
+                                        <div class="rating-progress-bar">
+                                            <div class="rating-line" style="width: 45%;"></div>
+                                        </div>
+
+                                        <div class="rating-meta">
+                                            <span class="rating-star">
+													<span class="rating-bar" style="width: 80%;"></span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+            <div class="progress h-2 bg-[#111] rounded-full overflow-hidden mb-3">
+              <div class="progress-fill bg-red-600 h-full" data-progress="80" style="width:0%"></div>
+            </div>
+
+            <div class="flex gap-2">
+              <button class="btn-ghost w-full py-2 rounded-md border border-red-900 text-sm text-gray-200 view-detail" data-title="Create Amazing Color Schemes for Your UX">Explore</button>
+              <button class="btn-primary w-28 py-2 rounded-md text-white text-sm">Enroll</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="course-card bg-[#0d0d0f] rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2" data-category="all wishlist">
+          <div class="relative h-44">
+            <img data-src="https://images.unsplash.com/photo-1521805109767-8f7d3a8b7b6a?q=80&w=1200&auto=format&fit=crop" alt="course image" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3">
+              <button class="option-btn bg-[#0b0b0b]/70 p-2 rounded-md text-gray-200"><i class="bi bi-three-dots-vertical"></i></button>
+              <div class="option-menu hidden mt-2 bg-[#0a0a0a] border border-red-900 rounded-md p-2 text-sm w-52 shadow-xl">
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-share me-2"></i>Share</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-folder-plus me-2"></i>Create Collection</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded favorite"> <i class="bi bi-star me-2"></i>Favorite</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded archive"> <i class="bi bi-archive me-2"></i>Archive</a>
+                <div class="border-t border-red-900 my-2"></div>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded view-detail" data-title="Culture & Leadership: Strategies">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA6Q--GomBOL-m2hq88C9FtMghXL8jLK_mDg&s" class="w-11 h-11 rounded-full object-cover" alt="author">
+              <div>
+                <div class="text-white font-semibold">Edgar H. Schein</div>
+                <div class="text-sm text-gray-400">Father of organizational culture</div>
+              </div>
+            </div>
+
+            <h3 class="text-lg font-semibold text-white mb-2">Culture & Leadership: Strategies for a Successful Business</h3>
+
+          <div class="courses-rating">
+                                        <p>15% Complete</p>
+
+                                        <div class="rating-progress-bar">
+                                            <div class="rating-line" style="width: 80%;"></div>
+                                        </div>
+
+                                        <div class="rating-meta">
+                                            <span class="rating-star">
+													<span class="rating-bar" style="width: 80%;"></span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+            <div class="progress h-2 bg-[#111] rounded-full overflow-hidden mb-3">
+              <div class="progress-fill bg-red-600 h-full" data-progress="15" style="width:0%"></div>
+            </div>
+
+            <div class="flex gap-2">
+              <button class="btn-ghost w-full py-2 rounded-md border border-red-900 text-sm text-gray-200 view-detail" data-title="Culture & Leadership: Strategies">Explore</button>
+              <button class="btn-primary w-28 py-2 rounded-md text-white text-sm">Enroll</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="course-card bg-[#0d0d0f] rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2" data-category="all enrolled">
+          <div class="relative h-44">
+            <img data-src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop" alt="course image" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3">
+              <button class="option-btn bg-[#0b0b0b]/70 p-2 rounded-md text-gray-200"><i class="bi bi-three-dots-vertical"></i></button>
+              <div class="option-menu hidden mt-2 bg-[#0a0a0a] border border-red-900 rounded-md p-2 text-sm w-52 shadow-xl">
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-share me-2"></i>Share</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-folder-plus me-2"></i>Create Collection</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded favorite"> <i class="bi bi-star me-2"></i>Favorite</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded archive"> <i class="bi bi-archive me-2"></i>Archive</a>
+                <div class="border-t border-red-900 my-2"></div>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded view-detail" data-title="Finance Series: Learn to Budget">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=60&auto=format&fit=crop" class="w-11 h-11 rounded-full object-cover" alt="author">
+              <div>
+                <div class="text-white font-semibold">Jason Williams</div>
+                <div class="text-sm text-gray-400">Ohula Malsh</div>
+              </div>
+            </div>
+
+            <h3 class="text-lg font-semibold text-white mb-2">Finance Series: Learn to Budget and Calculate your Net Worth.</h3>
+
+          <div class="courses-rating">
+                                        <p>65% Complete</p>
+
+                                        <div class="rating-progress-bar">
+                                            <div class="rating-line" style="width: 65%;"></div>
+                                        </div>
+
+                                        <div class="rating-meta">
+                                            <span class="rating-star">
+													<span class="rating-bar" style="width: 80%;"></span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+            <div class="progress h-2 bg-[#111] rounded-full overflow-hidden mb-3">
+              <div class="progress-fill bg-red-600 h-full" data-progress="45" style="width:0%"></div>
+            </div>
+
+            <div class="flex gap-2">
+              <button class="btn-ghost w-full py-2 rounded-md border border-red-900 text-sm text-gray-200 view-detail" data-title="Finance Series: Learn to Budget">Explore</button>
+              <button class="btn-primary w-28 py-2 rounded-md text-white text-sm">Enroll</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="course-card bg-[#0d0d0f] rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2" data-category="all collections">
+          <div class="relative h-44">
+            <img data-src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="course image" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3">
+              <button class="option-btn bg-[#0b0b0b]/70 p-2 rounded-md text-gray-200"><i class="bi bi-three-dots-vertical"></i></button>
+              <div class="option-menu hidden mt-2 bg-[#0a0a0a] border border-red-900 rounded-md p-2 text-sm w-52 shadow-xl">
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-share me-2"></i>Share</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-folder-plus me-2"></i>Create Collection</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded favorite"> <i class="bi bi-star me-2"></i>Favorite</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded archive"> <i class="bi bi-archive me-2"></i>Archive</a>
+                <div class="border-t border-red-900 my-2"></div>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded view-detail" data-title="Build Brand Into Marketing">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1545996124-1f1a2b8e1f1b?q=80&w=60&auto=format&fit=crop" class="w-11 h-11 rounded-full object-cover" alt="author">
+              <div>
+                <div class="text-white font-semibold">Pamela Foster</div>
+                <div class="text-sm text-gray-400">Ohula Malsh</div>
+              </div>
+            </div>
+
+            <h3 class="text-lg font-semibold text-white mb-2">Build Brand Into Marketing: Tackling the New Marketing Landscape</h3>
+
+            <div class="courses-rating">
+                                        <p>45% Complete</p>
+
+                                        <div class="rating-progress-bar">
+                                            <div class="rating-line" style="width: 38%;"></div>
+                                        </div>
+
+                                        <div class="rating-meta">
+                                            <span class="rating-star">
+													<span class="rating-bar" style="width: 80%;"></span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+            <div class="progress h-2 bg-[#111] rounded-full overflow-hidden mb-3">
+              <div class="progress-fill bg-red-600 h-full" data-progress="38" style="width:0%"></div>
+            </div>
+
+            <div class="flex gap-2">
+              <button class="btn-ghost w-full py-2 rounded-md border border-red-900 text-sm text-gray-200 view-detail" data-title="Build Brand Into Marketing">Explore</button>
+              <button class="btn-primary w-28 py-2 rounded-md text-white text-sm">Enroll</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="course-card bg-[#0d0d0f] rounded-2xl overflow-hidden shadow-lg transform transition hover:-translate-y-2" data-category="all wishlist">
+          <div class="relative h-44">
+            <img data-src="https://images.unsplash.com/photo-1526318472351-c75fcf0708c9?q=80&w=1200&auto=format&fit=crop" alt="course image" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3">
+              <button class="option-btn bg-[#0b0b0b]/70 p-2 rounded-md text-gray-200"><i class="bi bi-three-dots-vertical"></i></button>
+              <div class="option-menu hidden mt-2 bg-[#0a0a0a] border border-red-900 rounded-md p-2 text-sm w-52 shadow-xl">
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-share me-2"></i>Share</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded"> <i class="bi bi-folder-plus me-2"></i>Create Collection</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded favorite"> <i class="bi bi-star me-2"></i>Favorite</a>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded archive"> <i class="bi bi-archive me-2"></i>Archive</a>
+                <div class="border-t border-red-900 my-2"></div>
+                <a href="#" class="block px-3 py-2 hover:bg-gray-800 rounded view-detail" data-title="Full-Stack Web Dev">View Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=60&auto=format&fit=crop" class="w-11 h-11 rounded-full object-cover" alt="author">          
+              <div>
+                <div class="text-white font-semibold">Dev Instructor</div>
+                <div class="text-sm text-gray-400">Ohula Malsh</div>
+              </div>
+            </div>
+
+            <h3 class="text-lg font-semibold text-white mb-2">Full-Stack Web Development</h3>
+
+          <div class="courses-rating">
+                                        <p>0% Complete</p>
+
+                                        <div class="rating-progress-bar">
+                                            <div class="rating-line" style="width: 90%;"></div>
+                                        </div>
+
+                                        <div class="rating-meta">
+                                            <span class="rating-star">
+													<span class="rating-bar" style="width: 80%;"></span>
+                                            </span>
+                                        </div>
+                                    </div>
+
+            <div class="progress h-2 bg-[#111] rounded-full overflow-hidden mb-3">
+              <div class="progress-fill bg-red-600 h-full" data-progress="0" style="width:0%"></div>
+            </div>
+
+            <div class="flex gap-2">
+              <button class="btn-ghost w-full py-2 rounded-md border border-red-900 text-sm text-gray-200 view-detail" data-title="Full-Stack Web Dev">Explore</button>
+              <button class="btn-primary w-28 py-2 rounded-md text-white text-sm">Enroll</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- bottom nav -->
+      <div class="mt-8 flex items-center justify-between">
+        
+        <div>
+          <button class="px-3 py-2 rounded-md bg-[#0d0d0f] text-gray-300">Prev</button>
+          <button class="px-3 py-2 rounded-md bg-red-600 text-white ml-2">Next</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CTA -->
+  <section class="py-12 bg-gradient-to-tr from-[#080808] to-[#1a0000] relative overflow-hidden">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl font-bold text-white">Ready to start?</h3>
+        <p class="text-gray-400 mt-2">Download our mobile app to continue courses on the go.</p>
+      </div>
+      <div class="flex gap-3">
+        <button class="px-4 py-2 bg-red-600 rounded-md text-white">Get on Google Play</button>
+        <button class="px-4 py-2 border border-red-700 rounded-md text-red-500">App Store</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 bg-[#070707] border-t border-red-900">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div>
+          <img src="logo.png" height="72" width="252" alt="logo">
+          <p class="text-gray-400 mt-3">They want us to build them a LMS for free </p>
+
+          <ul class="widget-info"> <li> 
+            <p> <i class="bi bi-envelope"></i> <a href="mailto:blackoriginofficial@gmail.com"> blackoriginofficial@gmail.com </a> </p> </li> <li> <p> <i class="bi bi-telephone-fill"></i>  <a href="tel:01853453887"> 01853453887</a> </p> 
+          <div class="flex gap-3 mt-3">
+            <a class="text-gray-400 hover:text-red-500" href="#"><i class="bi bi-facebook"></i></a>
+            <a class="text-gray-400 hover:text-red-500" href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h6 class="text-white font-semibold mb-3">Categories</h6>
+          <ul class="text-gray-400 space-y-2">
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">MENT Stack</a></li>
+            <li><a href="#">CCNA</a></li>
+            <li><a href="#">Python</a></li>
+            <li><a href="#">MS Office</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h6 class="text-white font-semibold mb-3">Quick Links</h6>
+          <ul class="text-gray-400 space-y-2">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Discussion</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Customer Support</a></li>
+            <li><a href="#">Course FAQ’s</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h6 class="text-white font-semibold mb-3">Subscribe</h6>
+          <p class="text-gray-400 mb-3">Get updates about new courses and offers.</p>
+          <form id="subscribeForm" class="flex gap-2">
+            <input id="subscribeEmail" type="email" placeholder="Email here" class="bg-[#0b0b0b] rounded-md px-3 py-2 text-gray-200 w-full" />
+            <button class="px-3 py-2 bg-red-600 rounded-md text-white">Subscribe</button>
+          </form>
+          <div id="subscribeMsg" class="mt-2 text-sm"></div>
+        </div>
+      </div>
+
+      <div class="mt-8 border-t border-red-900 pt-4 flex flex-col md:flex-row justify-between text-gray-400">
+        <div>&copy; inspired from Black Origin team & recreated by Rozy Sultana</div>
+        <div class="mt-2 md:mt-0">Terms • Privacy • Sitemap</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- course detail modal -->
+  <div id="courseModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60">
+    <div class="bg-[#0b0b0b] rounded-xl max-w-2xl w-full mx-4 overflow-hidden shadow-xl">
+      <div class="p-4 flex justify-between items-start border-b border-red-900">
+        <h4 id="modalTitle" class="text-lg font-semibold text-white">Course Title</h4>
+        <button id="closeModal" class="text-gray-300"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="p-4 text-gray-300" id="modalBody">
+        Course details...
+      </div>
+      <div class="p-4 border-t border-red-900 flex justify-end gap-3">
+        <button id="modalEnroll" class="px-4 py-2 bg-red-600 rounded-md text-white">Start Course</button>
+        <button id="modalClose2" class="px-4 py-2 border border-red-900 rounded-md text-gray-200">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- back-to-top -->
+  <button id="backTop" class="fixed right-6 bottom-6 bg-red-600 text-white w-11 h-11 rounded-full shadow-lg hidden"><i class="bi bi-chevron-up"></i></button>
+
+  <!-- custom script -->
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
